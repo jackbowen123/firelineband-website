@@ -1,275 +1,275 @@
 {
-    "site":  {
-                 "title":  "FireLine | Live Function Band",
-                 "description":  "FireLine are a high-energy function band delivering top-notch live performances with a rock-edged twist.",
-                 "favicon":  "assets/fireline-promo.jpg"
-             },
-    "brand":  {
-                  "logo":  "assets/fireline-promo.jpg",
-                  "imageAlt":  "FireLine",
-                  "homeLabel":  "FireLine home"
-              },
-    "navigation":  {
-                       "label":  "Main navigation",
-                       "menuOpen":  "Open menu",
-                       "menuClose":  "Close menu",
-                       "about":  "About",
-                       "media":  "Media",
-                       "music":  "Music",
-                       "gigs":  "Gigs",
-                       "members":  "Meet the band",
-                       "faq":  "FAQ",
-                       "admin":  "Admin",
-                       "contact":  "Contact"
-                   },
-    "hero":  {
-                 "video":  {
-                               "source":  "assets/first gig reel.mp4",
-                               "poster":  "assets/fireline-band.jpg"
-                           },
-                 "brand":  "FIRELINE",
-                 "eyebrow":  "High-energy live function band",
-                 "titleStart":  "Make your night",
-                 "titleEmphasis":  "ignite.",
-                 "copy":  "Top-notch live performances with a rock-edged twist. FireLine brings the energy, the sound and the singalong moments to your next big night.",
-                 "button":  "Enquire now",
-                 "buttonHref":  "#contact",
-                 "scrollLabel":  "Discover",
-                 "scrollAriaLabel":  "Scroll to about",
-                 "soundOnLabel":  "Unmute video",
-                 "soundOffLabel":  "Mute video"
-             },
-    "intro":  {
-                  "eyebrow":  "Who we are",
-                  "headingStart":  "Top-notch live performance with a",
-                  "headingEmphasis":  "rock-edged twist.",
-                  "image":  "assets/fireline-band.jpg",
-                  "imageAlt":  "FireLine together at the Vintage Vault",
-                  "lead":  "A high-energy function band with a sound all our own.",
-                  "copy":  "FireLine brings top-notch live performance and a rock-edged twist to parties and events. From the first note to the last singalong, we’re here to make your night one to remember."
-              },
-    "services":  {
-                     "banner":  {
-                                    "image":  "assets/fireline-neon-banner.svg",
-                                    "alt":  "Neon-lit silhouettes of the band"
-                                },
-                     "headingStart":  "Made for",
-                     "headingEmphasis":  "big nights.",
-                     "items":  [
-                                   {
-                                       "title":  "High-energy live set",
-                                       "description":  "Big live sound, rock attitude and songs that bring everyone into the moment.",
-                                       "icon":  "assets/neon-icon-vocal.svg"
-                                   },
-                                   {
-                                       "title":  "Sound that hits",
-                                       "description":  "Powerful live performance and an onstage setup ready to bring the atmosphere.",
-                                       "icon":  "assets/neon-icon-drums.svg"
-                                   },
-                                   {
-                                       "title":  "Parties \u0026 events",
-                                       "description":  "FireLine brings the soundtrack and energy for your next celebration or event.",
-                                       "icon":  "assets/neon-icon-guitar.svg"
-                                   }
-                               ]
-                 },
-    "video":  {
-                  "eyebrow":  "See FireLine live",
-                  "headingStart":  "Turn it up.",
-                  "headingEmphasis":  "Get a feel for the show.",
-                  "description":  "Watch FireLine live at the Vintage Vault, from the band’s YouTube channel.",
-                  "channelLabel":  "Visit our YouTube channel",
-                  "channelUrl":  "https://www.youtube.com/@firelineband-c2w",
-                  "playerUrl":  "https://www.youtube.com/embed/wo9KggwCZvA?rel=0",
-                  "playerTitle":  "Fireline Live at the Vintage Vault",
-                  "galleryButton":  "See more photos ↗",
-                  "galleryButtonLabel":  "Open FireLine photo gallery",
-                  "galleryImage":  "assets/WhatsApp Image 2026-12-19 at 10.57.07.jpeg",
-                  "galleryImageAlt":  ""
-              },
-    "gallery":  {
-                    "title":  "FireLine photo gallery",
-                    "closeLabel":  "Close photo gallery",
-                    "previousLabel":  "Previous photo",
-                    "nextLabel":  "Next photo",
-                    "regionLabel":  "FireLine gallery photos",
-                    "images":  [
-                                   {
-                                       "source":  "assets/gallery/WhatsApp Image 2026-12-19 at 10.57.07_.jpeg",
-                                       "alt":  "FireLine performing together on stage under red lights."
-                                   },
-                                   {
-                                       "source":  "assets/gallery/WhatsApp Image 2026-12-19 at 14.24.21.jpeg",
-                                       "alt":  "FireLine guitarist performing with his guitar under blue stage lights."
-                                   },
-                                   {
-                                       "source":  "assets/gallery/WhatsApp Image 2026-11-11 at 11.08.45.jpeg",
-                                       "alt":  "FireLine neon promotional poster for a show at The Red Lion in Sundon."
-                                   },
-                                   {
-                                       "source":  "assets/gallery/fireline-band.jpg",
-                                       "alt":  "FireLine together at the Vintage Vault."
-                                   }
-                               ]
-                },
-    "music":  {
-                  "eyebrow":  "Our sound",
-                  "headingStart":  "One band.",
-                  "headingEmphasis":  "Every anthem.",
-                  "artistsHeading":  "Some of the artists we cover",
-                  "artistsAriaLabel":  "Artists FireLine covers",
-                  "artists":  [
-                                  "Queen",
-                                  "Taylor Swift",
-                                  "AC/DC",
-                                  "Madonna",
-                                  "Beyoncé",
-                                  "Stevie Wonder",
-                                  "Mariah Carey",
-                                  "Spice Girls",
-                                  "Green Day",
-                                  "Bon Jovi",
-                                  "Katy Perry",
-                                  "P!nk",
-                                  "The Killers",
-                                  "Blink-182",
-                                  "Wham!",
-                                  "Journey",
-                                  "No Doubt",
-                                  "Earth, Wind \u0026 Fire",
-                                  "Gloria Gaynor",
-                                  "Chaka Khan"
-                              ],
-                  "note":  "A selection from our set, spanning classic hits through to today’s favourites."
-              },
-    "gigs":  {
-                 "eyebrow":  "Catch us live",
-                 "headingStart":  "Upcoming",
-                 "headingEmphasis":  "gigs.",
-                 "widgetId":  "25736797",
-                 "facebookUrl":  "https://www.facebook.com/profile.php?id=61587026708968\u0026sk=events",
-                 "facebookButton":  "View all Facebook events",
-                 "note":  "Event details and updates come from our Facebook page."
-             },
-    "members":  {
-                    "eyebrow":  "Meet the people behind FireLine",
-                    "headingStart":  "Four players.",
-                    "headingEmphasis":  "One live sound.",
-                    "items":  [
-                                  {
-                                      "image":  "assets/1WhatsApp Image 2026-12-20 at 16.29.22.jpeg",
-                                      "imageAlt":  "FireLine vocalist singing into a microphone",
-                                      "role":  "Lead vocals",
-                                      "name":  "Ginny",
-                                      "description":  "Bringing the songs to life and drawing the room into the moment."
-                                  },
-                                  {
-                                      "image":  "assets/_WhatsApp Image 2026-12-20 at 16.29.22.jpeg",
-                                      "imageAlt":  "FireLine bass player performing on stage",
-                                      "role":  "Bass",
-                                      "name":  "Callum",
-                                      "description":  "Locking in with the drums to keep every song moving."
-                                  },
-                                  {
-                                      "image":  "assets/WhatsApp Image 2026-12-20 at 16.28.11.jpeg",
-                                      "imageAlt":  "FireLine guitarist playing under blue stage lights",
-                                      "role":  "Guitar",
-                                      "name":  "Jack",
-                                      "description":  "Driving the set with the riffs, hooks and rock-edged sound."
-                                  },
-                                  {
-                                      "image":  "assets/WhatsApp Image 2026-12-20 at 16.29.22.jpeg",
-                                      "imageAlt":  "FireLine drummer performing under purple stage lights",
-                                      "role":  "Drums",
-                                      "name":  "Andy",
-                                      "description":  "Setting the pace and bringing the power behind the band."
-                                  }
-                              ]
-                },
-    "faq":  {
-                "eyebrow":  "The useful details",
-                "headingStart":  "Frequently asked",
-                "headingEmphasis":  "questions.",
-                "items":  [
-                              {
-                                  "question":  "What kind of events do FireLine play?",
-                                  "answer":  "FireLine are a high-energy covers band for parties, pubs, clubs, weddings and other events."
-                              },
-                              {
-                                  "question":  "What music do you play?",
-                                  "answer":  "The set spans decades and styles, with covers from classic artists like Queen and Stevie Wonder to current pop favourites. See the music section for more examples."
-                              },
-                              {
-                                  "question":  "Can we request songs?",
-                                  "answer":  "Tell us about any must-play songs when you enquire, and we’ll confirm what we can include."
-                              },
-                              {
-                                  "question":  "How do I enquire about a date?",
-                                  "answer":  "Use the contact form below or email jbowen504@gmail.com with your date and event details."
-                              },
-                              {
-                                  "question":  "Where can I find your upcoming gigs?",
-                                  "answer":  "Visit FireLine’s Facebook Events page for the latest public dates and event details."
-                              }
-                          ]
-            },
-    "testimonials":  {
-                         "eyebrow":  "Kind words",
-                         "headingStart":  "What people",
-                         "headingEmphasis":  "say.",
-                         "items":  [
-                                       {
-                                           "quote":  "“Add your first customer quote here.”",
-                                           "author":  "Customer name"
-                                       },
-                                       {
-                                           "quote":  "“Add your second customer quote here.”",
-                                           "author":  "Customer name"
-                                       },
-                                       {
-                                           "quote":  "“Add your third customer quote here.”",
-                                           "author":  "Customer name"
-                                       }
-                                   ]
-                     },
-    "contact":  {
-                    "eyebrow":  "Let’s get you moving",
-                    "headingStart":  "Check your date",
-                    "headingEmphasis":  "and get in touch.",
-                    "description":  "Tell us about your event and we’ll come back to you with availability and a tailored quote.",
-                    "phone":  "Phone: [phone number]",
-                    "email":  "jbowen504@gmail.com",
-                    "form":  {
-                                 "firstName":  "First name",
-                                 "lastName":  "Last name",
-                                 "email":  "Email address",
-                                 "eventDate":  "Event date",
-                                 "location":  "Event location",
-                                 "locationPlaceholder":  "Town or postcode",
-                                 "message":  "Tell us about your event",
-                                 "messagePlaceholder":  "Event type, venue, guest count and anything else…",
-                                 "submit":  "Send enquiry"
-                             }
-                },
-    "footer":  {
-                   "tagline":  "High-energy live music for every celebration.",
-                   "copyright":  "FireLine. All rights reserved.",
-                   "social":  [
-                                  {
-                                      "label":  "Facebook",
-                                      "url":  "https://www.facebook.com/profile.php?id=61587026708968"
-                                  },
-                                  {
-                                      "label":  "YouTube",
-                                      "url":  "https://www.youtube.com/@firelineband-c2w"
-                                  },
-                                  {
-                                      "label":  "Instagram",
-                                      "url":  "https://www.instagram.com/firelineband/"
-                                  }
-                              ]
-               },
-    "images":  {
-                   "testimonialBackground":  "assets/fireline-promo.jpg"
-               }
+  "site": {
+    "title": "FireLine | Live Function Band",
+    "description": "FireLine are a high-energy function band delivering top-notch live performances with a rock-edged twist.",
+    "favicon": "assets/fireline-promo.jpg"
+  },
+  "brand": {
+    "logo": "assets/fireline-promo.jpg",
+    "imageAlt": "FireLine",
+    "homeLabel": "FireLine home"
+  },
+  "navigation": {
+    "contact": "Contact",
+    "media": "Media",
+    "music": "Music",
+    "menuOpen": "Open menu",
+    "about": "About",
+    "gigs": "Gigs",
+    "admin": "Admin",
+    "label": "Main navigation",
+    "faq": "FAQ",
+    "members": "Meet the band",
+    "menuClose": "Close menu"
+  },
+  "hero": {
+    "soundOnLabel": "Unmute video",
+    "scrollLabel": "Discover",
+    "brand": "FIRELINE",
+    "eyebrow": "High-energy live function band",
+    "titleStart": "Make your night",
+    "button": "Enquire now",
+    "soundOffLabel": "Mute video",
+    "titleEmphasis": "ignite.",
+    "copy": "Top-notch live performances with a rock-edged twist. Fireline brings the energy, the sound and the singalong moments to your next big night.",
+    "video": {
+      "source": "assets/first gig reel.mp4",
+      "poster": "assets/fireline-band.jpg"
+    },
+    "buttonHref": "#contact",
+    "scrollAriaLabel": "Scroll to about"
+  },
+  "intro": {
+    "eyebrow": "Who we are",
+    "headingStart": "Top-notch live performance with a",
+    "headingEmphasis": "rock-edged twist.",
+    "image": "assets/fireline-band.jpg",
+    "imageAlt": "FireLine together at the Vintage Vault",
+    "lead": "A high-energy function band with a sound all our own.",
+    "copy": "FireLine brings top-notch live performance and a rock-edged twist to parties and events. From the first note to the last singalong, we’re here to make your night one to remember."
+  },
+  "services": {
+    "banner": {
+      "image": "assets/fireline-neon-banner.svg",
+      "alt": "Neon-lit silhouettes of the band"
+    },
+    "headingStart": "Made for",
+    "headingEmphasis": "big nights.",
+    "items": [
+      {
+        "title": "High-energy live set",
+        "description": "Big live sound, rock attitude and songs that bring everyone into the moment.",
+        "icon": "assets/neon-icon-vocal.svg"
+      },
+      {
+        "title": "Sound that hits",
+        "description": "Powerful live performance and an onstage setup ready to bring the atmosphere.",
+        "icon": "assets/neon-icon-drums.svg"
+      },
+      {
+        "title": "Parties & events",
+        "description": "FireLine brings the soundtrack and energy for your next celebration or event.",
+        "icon": "assets/neon-icon-guitar.svg"
+      }
+    ]
+  },
+  "video": {
+    "headingStart": "Turn it up.",
+    "galleryImageAlt": "",
+    "galleryButton": "See more photos ↗",
+    "galleryImage": "assets/WhatsApp Image 2026-12-19 at 10.57.07.jpeg",
+    "eyebrow": "See FireLine live",
+    "channelUrl": "https://www.youtube.com/@firelineband-c2w",
+    "playerUrl": "https://www.youtube.com/embed/wo9KggwCZvA?rel=0",
+    "galleryButtonLabel": "Open FireLine photo gallery",
+    "channelLabel": "Visit our YouTube channel",
+    "playerTitle": "Fireline Live at the Vintage Vault",
+    "description": "Watch FireLine live at the Vintage Vault, from the band’s YouTube channel.",
+    "headingEmphasis": "Get a feel for the show."
+  },
+  "gallery": {
+    "title": "FireLine photo gallery",
+    "closeLabel": "Close photo gallery",
+    "previousLabel": "Previous photo",
+    "nextLabel": "Next photo",
+    "regionLabel": "FireLine gallery photos",
+    "images": [
+      {
+        "source": "assets/gallery/WhatsApp Image 2026-12-19 at 10.57.07_.jpeg",
+        "alt": "FireLine performing together on stage under red lights."
+      },
+      {
+        "source": "assets/gallery/WhatsApp Image 2026-12-19 at 14.24.21.jpeg",
+        "alt": "FireLine guitarist performing with his guitar under blue stage lights."
+      },
+      {
+        "source": "assets/gallery/WhatsApp Image 2026-11-11 at 11.08.45.jpeg",
+        "alt": "FireLine neon promotional poster for a show at The Red Lion in Sundon."
+      },
+      {
+        "source": "assets/gallery/fireline-band.jpg",
+        "alt": "FireLine together at the Vintage Vault."
+      }
+    ]
+  },
+  "music": {
+    "eyebrow": "Our sound",
+    "headingStart": "One band.",
+    "headingEmphasis": "Every anthem.",
+    "artistsHeading": "Some of the artists we cover",
+    "artistsAriaLabel": "Artists FireLine covers",
+    "artists": [
+      "Queen",
+      "Taylor Swift",
+      "AC/DC",
+      "Madonna",
+      "Beyoncé",
+      "Stevie Wonder",
+      "Mariah Carey",
+      "Spice Girls",
+      "Green Day",
+      "Bon Jovi",
+      "Katy Perry",
+      "P!nk",
+      "The Killers",
+      "Blink-182",
+      "Wham!",
+      "Journey",
+      "No Doubt",
+      "Earth, Wind & Fire",
+      "Gloria Gaynor",
+      "Chaka Khan"
+    ],
+    "note": "A selection from our set, spanning classic hits through to today’s favourites."
+  },
+  "gigs": {
+    "eyebrow": "Catch us live",
+    "headingStart": "Upcoming",
+    "headingEmphasis": "gigs.",
+    "widgetId": "25736797",
+    "facebookUrl": "https://www.facebook.com/profile.php?id=61587026708968&sk=events",
+    "facebookButton": "View all Facebook events",
+    "note": "Event details and updates come from our Facebook page."
+  },
+  "members": {
+    "eyebrow": "Meet the people behind FireLine",
+    "headingStart": "Four players.",
+    "headingEmphasis": "One live sound.",
+    "items": [
+      {
+        "image": "assets/1WhatsApp Image 2026-12-20 at 16.29.22.jpeg",
+        "imageAlt": "FireLine vocalist singing into a microphone",
+        "role": "Lead vocals",
+        "name": "Ginny",
+        "description": "Bringing the songs to life and drawing the room into the moment."
+      },
+      {
+        "image": "assets/_WhatsApp Image 2026-12-20 at 16.29.22.jpeg",
+        "imageAlt": "FireLine bass player performing on stage",
+        "role": "Bass",
+        "name": "Callum",
+        "description": "Locking in with the drums to keep every song moving."
+      },
+      {
+        "image": "assets/WhatsApp Image 2026-12-20 at 16.28.11.jpeg",
+        "imageAlt": "FireLine guitarist playing under blue stage lights",
+        "role": "Guitar",
+        "name": "Jack",
+        "description": "Driving the set with the riffs, hooks and rock-edged sound."
+      },
+      {
+        "image": "assets/WhatsApp Image 2026-12-20 at 16.29.22.jpeg",
+        "imageAlt": "FireLine drummer performing under purple stage lights",
+        "role": "Drums",
+        "name": "Andy",
+        "description": "Setting the pace and bringing the power behind the band."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "The useful details",
+    "headingStart": "Frequently asked",
+    "headingEmphasis": "questions.",
+    "items": [
+      {
+        "question": "What kind of events do FireLine play?",
+        "answer": "FireLine are a high-energy covers band for parties, pubs, clubs, weddings and other events."
+      },
+      {
+        "question": "What music do you play?",
+        "answer": "The set spans decades and styles, with covers from classic artists like Queen and Stevie Wonder to current pop favourites. See the music section for more examples."
+      },
+      {
+        "question": "Can we request songs?",
+        "answer": "Tell us about any must-play songs when you enquire, and we’ll confirm what we can include."
+      },
+      {
+        "question": "How do I enquire about a date?",
+        "answer": "Use the contact form below or email jbowen504@gmail.com with your date and event details."
+      },
+      {
+        "question": "Where can I find your upcoming gigs?",
+        "answer": "Visit FireLine’s Facebook Events page for the latest public dates and event details."
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Kind words",
+    "headingStart": "What people",
+    "headingEmphasis": "say.",
+    "items": [
+      {
+        "quote": "“Add your first customer quote here.”",
+        "author": "Customer name"
+      },
+      {
+        "quote": "“Add your second customer quote here.”",
+        "author": "Customer name"
+      },
+      {
+        "quote": "“Add your third customer quote here.”",
+        "author": "Customer name"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Let’s get you moving",
+    "headingStart": "Check your date",
+    "headingEmphasis": "and get in touch.",
+    "description": "Tell us about your event and we’ll come back to you with availability and a tailored quote.",
+    "phone": "Phone: [phone number]",
+    "email": "jbowen504@gmail.com",
+    "form": {
+      "lastName": "Last name",
+      "message": "Tell us about your event",
+      "eventDate": "Event date",
+      "messagePlaceholder": "Event type, venue, guest count and anything else…",
+      "location": "Event location",
+      "submit": "Send enquiry",
+      "firstName": "First name",
+      "email": "Email address",
+      "locationPlaceholder": "Town or postcode"
+    }
+  },
+  "footer": {
+    "tagline": "High-energy live music for every celebration.",
+    "copyright": "FireLine. All rights reserved.",
+    "social": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/profile.php?id=61587026708968"
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@firelineband-c2w"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/firelineband/"
+      }
+    ]
+  },
+  "images": {
+    "testimonialBackground": "assets/fireline-promo.jpg"
+  }
 }
