@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="320" viewBox="0 0 118 320">
+  <defs>
+    <filter id="neon-cutout" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 .8 0 .8 0 -.1"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="1.8" intercept="-.22"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <image href="neon%20band.png" x="-337" y="-58" width="1046" height="436" filter="url(#neon-cutout)"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="667" viewBox="0 0 1600 667" role="img" aria-labelledby="title description">
+  <title id="title">FireLine neon band banner</title>
+  <desc id="description">Four neon-purple musician silhouettes across a starry stage.</desc>
+  <defs>
+    <radialGradient id="stage-glow" cx="50%" cy="62%" r="62%">
+      <stop offset="0" stop-color="#8d00ff" stop-opacity=".24"/>
+      <stop offset=".55" stop-color="#4b0080" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#08030e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="edge-vignette" cx="50%" cy="48%" r="70%">
+      <stop offset=".48" stop-color="#05020a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#05020a" stop-opacity=".42"/>
+    </radialGradient>
+    <filter id="neon-bloom" x="-12%" y="-18%" width="124%" height="136%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="667" fill="#07030d"/>
+  <rect width="1600" height="667" fill="url(#stage-glow)"/>
+  <image href="neon%20band.png" width="1600" height="667" preserveAspectRatio="xMidYMid meet" opacity=".34" filter="url(#neon-bloom)"/>
+  <image href="neon%20band.png" width="1600" height="667" preserveAspectRatio="xMidYMid meet"/>
+  <rect width="1600" height="667" fill="url(#edge-vignette)"/>
+</svg>

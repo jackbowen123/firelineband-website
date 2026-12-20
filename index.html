@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FireLine are a high-energy function band delivering top-notch live performances with a rock-edged twist." data-content-meta="site.description">
+  <title data-content-text="site.title">FireLine | Live Function Band</title>
+  <link rel="icon" href="assets/fireline-promo.jpg" type="image/jpeg" data-content-href="site.favicon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="FireLine home" data-content-aria-label="brand.homeLabel">
+      <img class="brand-art" src="assets/fireline-promo.jpg" alt="FireLine" data-content-src="brand.logo" data-content-alt="brand.imageAlt">
+    </a>
+    <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav" data-content-aria-label="navigation.menuOpen">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="menu-backdrop" aria-hidden="true"></div>
+    <nav class="nav" id="main-nav" aria-label="Main navigation" data-content-aria-label="navigation.label">
+      <a href="#about" data-content-text="navigation.about">About</a>
+      <a href="#video" data-content-text="navigation.media">Media</a>
+      <a href="#music" data-content-text="navigation.music">Music</a>
+      <a href="#gigs" data-content-text="navigation.gigs">Gigs</a>
+      <a href="#members" data-content-text="navigation.members">Meet the band</a>
+      <a href="#faq" data-content-text="navigation.faq">FAQ</a>
+      <a href="/admin/index.html" data-content-text="navigation.admin">Admin</a>
+      <a class="nav-cta" href="#contact" data-content-text="navigation.contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-media">
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/fireline-band.jpg" aria-hidden="true" data-content-poster="hero.video.poster">
+          <source src="assets/first%20gig%20reel.mp4" type="video/mp4" data-content-src="hero.video.source">
+        </video>
+        <div class="hero-backdrop"></div>
+        <button class="hero-video-toggle" type="button" aria-label="Unmute video" title="Unmute video" aria-pressed="false">
+          <svg class="sound-icon sound-icon-muted" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5 6 9H3v6h3l5 4V5z"/>
+            <path d="m16 9 5 6m0-6-5 6"/>
+          </svg>
+          <svg class="sound-icon sound-icon-on" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5 6 9H3v6h3l5 4V5z"/>
+            <path d="M16 9a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="hero-content reveal">
+        <p class="hero-brand" data-content-text="hero.brand">FIRELINE</p>
+        <p class="eyebrow" data-content-text="hero.eyebrow">High-energy live function band</p>
+        <h1><span data-content-text="hero.titleStart">Make your night</span><br><em data-content-text="hero.titleEmphasis">ignite.</em></h1>
+        <p class="hero-copy" data-content-text="hero.copy">Top-notch live performances with a rock-edged twist. FireLine brings the energy, the sound and the singalong moments to your next big night.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact" data-content-text="hero.button" data-content-href="hero.buttonHref">Enquire now</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about" data-content-aria-label="hero.scrollAriaLabel">
+        <span data-content-text="hero.scrollLabel">Discover</span><i></i>
+      </a>
+    </section>
+
+    <section class="intro" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-content-text="intro.eyebrow">Who we are</p>
+        <h2><span data-content-text="intro.headingStart">Top-notch live performance with a</span> <em data-content-text="intro.headingEmphasis">rock-edged twist.</em></h2>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-image reveal">
+          <img src="assets/fireline-band.jpg" alt="FireLine together at the Vintage Vault" data-content-src="intro.image" data-content-alt="intro.imageAlt">
+        </div>
+        <div class="intro-copy reveal">
+          <p class="lead" data-content-text="intro.lead">A high-energy function band with a sound all our own.</p>
+          <p data-content-text="intro.copy">FireLine brings top-notch live performance and a rock-edged twist to parties and events. From the first note to the last singalong, we’re here to make your night one to remember.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <object class="services-banner" data="assets/fireline-neon-banner.svg" type="image/svg+xml" role="img" aria-label="Neon-lit silhouettes of the band" data-content-data="services.banner.image" data-content-aria-label="services.banner.alt"></object>
+      <div class="section-heading reveal">
+        <h2><span data-content-text="services.headingStart">Made for</span> <em data-content-text="services.headingEmphasis">big nights.</em></h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <div class="service-copy">
+            <h3 data-content-text="services.items.0.title">High-energy live set</h3>
+            <p data-content-text="services.items.0.description">Big live sound, rock attitude and songs that bring everyone into the moment.</p>
+          </div>
+          <object class="service-icon" data="assets/neon-icon-vocal.svg" type="image/svg+xml" aria-hidden="true" data-content-data="services.items.0.icon"></object>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-copy">
+            <h3 data-content-text="services.items.1.title">Sound that hits</h3>
+            <p data-content-text="services.items.1.description">Powerful live performance and an onstage setup ready to bring the atmosphere.</p>
+          </div>
+          <object class="service-icon" data="assets/neon-icon-drums.svg" type="image/svg+xml" aria-hidden="true" data-content-data="services.items.1.icon"></object>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-copy">
+            <h3 data-content-text="services.items.2.title">Parties & events</h3>
+            <p data-content-text="services.items.2.description">FireLine brings the soundtrack and energy for your next celebration or event.</p>
+          </div>
+          <object class="service-icon" data="assets/neon-icon-guitar.svg" type="image/svg+xml" aria-hidden="true" data-content-data="services.items.2.icon"></object>
+        </article>
+      </div>
+    </section>
+
+    <section class="video-section" id="video">
+      <div class="video-copy reveal">
+        <p class="eyebrow" data-content-text="video.eyebrow">See FireLine live</p>
+        <h2><span data-content-text="video.headingStart">Turn it up.</span><br><em data-content-text="video.headingEmphasis">Get a feel for the show.</em></h2>
+        <p data-content-text="video.description">Watch FireLine live at the Vintage Vault, from the band’s YouTube channel.</p>
+        <a class="text-link" href="https://www.youtube.com/@firelineband-c2w" target="_blank" rel="noreferrer" data-content-href="video.channelUrl"><span data-content-text="video.channelLabel">Visit our YouTube channel</span> <span>↗</span></a>
+      </div>
+      <div class="showcase-grid">
+        <div class="video-frame reveal">
+          <iframe
+            src="https://www.youtube.com/embed/wo9KggwCZvA?rel=0"
+            title="Fireline Live at the Vintage Vault"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            referrerpolicy="origin"
+            data-content-src="video.playerUrl"
+            data-content-title="video.playerTitle"
+            allowfullscreen></iframe>
+        </div>
+        <button class="gallery-item showcase-photo reveal" type="button" aria-label="Open FireLine photo gallery" aria-haspopup="dialog" aria-controls="photo-gallery" data-content-aria-label="video.galleryButtonLabel">
+          <img src="assets/WhatsApp%20Image%202026-12-19%20at%2010.57.07.jpeg" alt="" data-content-src="video.galleryImage" data-content-alt="video.galleryImageAlt">
+          <span data-content-text="video.galleryButton">See more photos ↗</span>
+        </button>
+      </div>
+    </section>
+
+    <dialog class="photo-gallery" id="photo-gallery" aria-labelledby="gallery-title">
+      <div class="gallery-dialog-content">
+        <div class="gallery-header">
+          <h2 class="gallery-title" id="gallery-title" data-content-text="gallery.title">FireLine photo gallery</h2>
+          <button class="gallery-close" type="button" aria-label="Close photo gallery" data-content-aria-label="gallery.closeLabel"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="gallery-viewer">
+          <button class="gallery-nav gallery-previous" type="button" aria-label="Previous photo" data-content-aria-label="gallery.previousLabel"><span aria-hidden="true">‹</span></button>
+          <div class="gallery-track" role="region" aria-label="FireLine gallery photos" tabindex="0" data-content-aria-label="gallery.regionLabel"></div>
+          <button class="gallery-nav gallery-next" type="button" aria-label="Next photo" data-content-aria-label="gallery.nextLabel"><span aria-hidden="true">›</span></button>
+        </div>
+        <p class="gallery-count" aria-live="polite"></p>
+      </div>
+    </dialog>
+
+    <section class="music" id="music">
+      <div class="music-panel reveal">
+        <p class="eyebrow" data-content-text="music.eyebrow">Our sound</p>
+        <h2><span data-content-text="music.headingStart">One band.</span><br><em data-content-text="music.headingEmphasis">Every anthem.</em></h2>
+      </div>
+      <div class="song-list reveal">
+        <h3 class="artists-heading" data-content-text="music.artistsHeading">Some of the artists we cover</h3>
+        <div class="songs" aria-label="Artists FireLine covers" data-content-aria-label="music.artistsAriaLabel"></div>
+        <p class="artist-note" data-content-text="music.note">A selection from our set, spanning classic hits through to today’s favourites.</p>
+      </div>
+    </section>
+
+    <section class="gigs" id="gigs">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-content-text="gigs.eyebrow">Catch us live</p>
+        <h2><span data-content-text="gigs.headingStart">Upcoming</span> <em data-content-text="gigs.headingEmphasis">gigs.</em></h2>
+      </div>
+      <div class="gig-list">
+        <div class="sk-fb-event" data-embed-id="25736797" data-content-embed-id="gigs.widgetId"></div>
+        <script src="https://widgets.sociablekit.com/facebook-page-events/widget.js" defer></script>
+      </div>
+      <div class="gigs-links">
+        <a class="button button-primary" href="https://www.facebook.com/profile.php?id=61587026708968&amp;sk=events" target="_blank" rel="noreferrer" data-content-href="gigs.facebookUrl" data-content-text="gigs.facebookButton">View all Facebook events</a>
+      </div>
+      <p class="gigs-note" data-content-text="gigs.note">Event details and updates come from our Facebook page.</p>
+    </section>
+
+    <section class="members" id="members">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-content-text="members.eyebrow">Meet the people behind FireLine</p>
+        <h2><span data-content-text="members.headingStart">Four players.</span><br><em data-content-text="members.headingEmphasis">One live sound.</em></h2>
+      </div>
+      <div class="member-grid">
+        <article class="member-card reveal">
+          <img src="assets/1WhatsApp%20Image%202026-12-20%20at%2016.29.22.jpeg" alt="FireLine vocalist singing into a microphone" data-content-src="members.items.0.image" data-content-alt="members.items.0.imageAlt">
+          <div class="member-copy">
+            <p class="eyebrow" data-content-text="members.items.0.role">Lead vocals</p>
+            <h3 data-content-text="members.items.0.name">Ginny</h3>
+            <p data-content-text="members.items.0.description">Bringing the songs to life and drawing the room into the moment.</p>
+          </div>
+        </article>
+        <article class="member-card reveal">
+          <img src="assets/_WhatsApp%20Image%202026-12-20%20at%2016.29.22.jpeg" alt="FireLine bass player performing on stage" data-content-src="members.items.1.image" data-content-alt="members.items.1.imageAlt">
+          <div class="member-copy">
+            <p class="eyebrow" data-content-text="members.items.1.role">Bass</p>
+            <h3 data-content-text="members.items.1.name">Callum</h3>
+            <p data-content-text="members.items.1.description">Locking in with the drums to keep every song moving.</p>
+          </div>
+        </article>
+        <article class="member-card reveal">
+          <img src="assets/WhatsApp%20Image%202026-12-20%20at%2016.28.11.jpeg" alt="FireLine guitarist playing under blue stage lights" data-content-src="members.items.2.image" data-content-alt="members.items.2.imageAlt">
+          <div class="member-copy">
+            <p class="eyebrow" data-content-text="members.items.2.role">Guitar</p>
+            <h3 data-content-text="members.items.2.name">Jack</h3>
+            <p data-content-text="members.items.2.description">Driving the set with the riffs, hooks and rock-edged sound.</p>
+          </div>
+        </article>
+        <article class="member-card reveal">
+          <img src="assets/WhatsApp%20Image%202026-12-20%20at%2016.29.22.jpeg" alt="FireLine drummer performing under purple stage lights" data-content-src="members.items.3.image" data-content-alt="members.items.3.imageAlt">
+          <div class="member-copy">
+            <p class="eyebrow" data-content-text="members.items.3.role">Drums</p>
+            <h3 data-content-text="members.items.3.name">Andy</h3>
+            <p data-content-text="members.items.3.description">Setting the pace and bringing the power behind the band.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-content-text="faq.eyebrow">The useful details</p>
+        <h2><span data-content-text="faq.headingStart">Frequently asked</span> <em data-content-text="faq.headingEmphasis">questions.</em></h2>
+      </div>
+      <div class="faq-list reveal">
+        <details>
+          <summary data-content-text="faq.items.0.question">What kind of events do FireLine play?</summary>
+          <p data-content-text="faq.items.0.answer">FireLine are a high-energy covers band for parties, pubs, clubs, weddings and other events.</p>
+        </details>
+        <details>
+          <summary data-content-text="faq.items.1.question">What music do you play?</summary>
+          <p data-content-text="faq.items.1.answer">The set spans decades and styles, with covers from classic artists like Queen and Stevie Wonder to current pop favourites. See the music section for more examples.</p>
+        </details>
+        <details>
+          <summary data-content-text="faq.items.2.question">Can we request songs?</summary>
+          <p data-content-text="faq.items.2.answer">Tell us about any must-play songs when you enquire, and we’ll confirm what we can include.</p>
+        </details>
+        <details>
+          <summary data-content-text="faq.items.3.question">How do I enquire about a date?</summary>
+          <p data-content-text="faq.items.3.answer">Use the contact form below or email jbowen504@gmail.com with your date and event details.</p>
+        </details>
+        <details>
+          <summary data-content-text="faq.items.4.question">Where can I find your upcoming gigs?</summary>
+          <p data-content-text="faq.items.4.answer">Visit FireLine’s Facebook Events page for the latest public dates and event details.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="quote-strip">
+      <div class="section-heading centered reveal">
+        <p class="eyebrow" data-content-text="testimonials.eyebrow">Kind words</p>
+        <h2><span data-content-text="testimonials.headingStart">What people</span> <em data-content-text="testimonials.headingEmphasis">say.</em></h2>
+      </div>
+      <div class="testimonial-grid">
+        <article class="testimonial reveal">
+          <blockquote data-content-text="testimonials.items.0.quote">“Add your first customer quote here.”</blockquote>
+          <p class="testimonial-author" data-content-text="testimonials.items.0.author">Customer name</p>
+        </article>
+        <article class="testimonial reveal">
+          <blockquote data-content-text="testimonials.items.1.quote">“Add your second customer quote here.”</blockquote>
+          <p class="testimonial-author" data-content-text="testimonials.items.1.author">Customer name</p>
+        </article>
+        <article class="testimonial reveal">
+          <blockquote data-content-text="testimonials.items.2.quote">“Add your third customer quote here.”</blockquote>
+          <p class="testimonial-author" data-content-text="testimonials.items.2.author">Customer name</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-copy reveal">
+        <p class="eyebrow" data-content-text="contact.eyebrow">Let’s get you moving</p>
+        <h2><span data-content-text="contact.headingStart">Check your date</span><br><em data-content-text="contact.headingEmphasis">and get in touch.</em></h2>
+        <p data-content-text="contact.description">Tell us about your event and we’ll come back to you with availability and a tailored quote.</p>
+        <div class="contact-details">
+          <span data-content-text="contact.phone">Phone: [phone number]</span>
+          <a href="mailto:jbowen504@gmail.com" data-content-email-link>jbowen504@gmail.com</a>
+        </div>
+      </div>
+      <form class="contact-form reveal" action="mailto:jbowen504@gmail.com" method="post" enctype="text/plain">
+        <div class="field-row">
+          <label><span data-content-text="contact.form.firstName">First name</span><input type="text" name="First name" required></label>
+          <label><span data-content-text="contact.form.lastName">Last name</span><input type="text" name="Last name" required></label>
+        </div>
+        <label><span data-content-text="contact.form.email">Email address</span><input type="email" name="Email" required></label>
+        <div class="field-row">
+          <label><span data-content-text="contact.form.eventDate">Event date</span><input type="date" name="Event date" required></label>
+          <label><span data-content-text="contact.form.location">Event location</span><input type="text" name="Location" placeholder="Town or postcode" required data-content-placeholder="contact.form.locationPlaceholder"></label>
+        </div>
+        <label><span data-content-text="contact.form.message">Tell us about your event</span><textarea name="Message" rows="4" placeholder="Event type, venue, guest count and anything else…" data-content-placeholder="contact.form.messagePlaceholder"></textarea></label>
+        <button class="button button-primary" type="submit" data-content-text="contact.form.submit">Send enquiry</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p data-content-text="footer.tagline">High-energy live music for every celebration.</p>
+    <div class="social-links">
+      <a href="https://www.facebook.com/profile.php?id=61587026708968" target="_blank" rel="noreferrer" data-content-href="footer.social.0.url" data-content-text="footer.social.0.label">Facebook</a>
+      <a href="https://www.youtube.com/@firelineband-c2w" target="_blank" rel="noreferrer" data-content-href="footer.social.1.url" data-content-text="footer.social.1.label">YouTube</a>
+      <a href="https://www.instagram.com/firelineband/" target="_blank" rel="noreferrer" data-content-href="footer.social.2.url" data-content-text="footer.social.2.label">Instagram</a>
+    </div>
+    <small>© <span id="year"></span> <span data-content-text="footer.copyright">FireLine. All rights reserved.</span></small>
+  </footer>
+
+  <script src="content-loader.js?v=1"></script>
+</body>
+</html>

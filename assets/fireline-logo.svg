@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 280" role="img" aria-labelledby="title description">
+  <title id="title">FireLine</title>
+  <desc id="description">FireLine live music, parties and events logo with a violet flame mark.</desc>
+  <defs>
+    <linearGradient id="violet" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#ead4ff"/>
+      <stop offset="1" stop-color="#a947e8"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M133 22c-16 34 29 56 27 91-1 24-16 42-35 56 13-22-9-40-21-52-5 25-29 37-29 68 0 34 26 59 62 59 41 0 66-32 61-69-5-34-31-59-41-82-9-20-2-45-24-71Z" fill="url(#violet)" stroke="#d3a6ff" stroke-width="5"/>
+    <path d="M132 137c-12 18-21 31-15 49 5 14 18 20 32 12" stroke="#fff" stroke-width="7"/>
+    <path d="M257 214h816" stroke="#67427b" stroke-width="2"/>
+  </g>
+  <text x="254" y="169" fill="url(#violet)" font-family="Barlow Condensed, Impact, Arial Narrow, sans-serif" font-size="168" font-style="italic" font-weight="800" letter-spacing="3">FIRELINE</text>
+  <text x="260" y="253" fill="#c8b7d3" font-family="DM Sans, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="8">LIVE MUSIC  •  PARTIES  •  EVENTS</text>
+</svg>

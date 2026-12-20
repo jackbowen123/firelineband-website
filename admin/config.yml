@@ -1,0 +1,243 @@
+backend:
+  name: github
+  repo: jackbowen123/firelineband-website
+  branch: main
+
+site_url: https://firelineband.co.uk
+display_url: https://firelineband.co.uk
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: website
+    label: Website
+    files:
+      - name: content
+        label: Website content
+        file: content.json
+        format: json
+        fields:
+          - label: Site title and search summary
+            name: site
+            widget: object
+            fields:
+              - { label: Page title, name: title, widget: string }
+              - { label: Search description, name: description, widget: text }
+              - { label: Browser tab image, name: favicon, widget: image }
+          - label: Logo and identity
+            name: brand
+            widget: object
+            fields:
+              - { label: Logo image, name: logo, widget: image }
+              - { label: Logo description, name: imageAlt, widget: string }
+              - { label: Home link accessibility label, name: homeLabel, widget: string }
+          - label: Navigation
+            name: navigation
+            widget: object
+            fields:
+              - { label: Navigation accessibility label, name: label, widget: string }
+              - { label: Open menu accessibility label, name: menuOpen, widget: string }
+              - { label: Close menu accessibility label, name: menuClose, widget: string }
+              - { label: About link, name: about, widget: string }
+              - { label: Media link, name: media, widget: string }
+              - { label: Music link, name: music, widget: string }
+              - { label: Gigs link, name: gigs, widget: string }
+              - { label: Members link, name: members, widget: string }
+              - { label: FAQ link, name: faq, widget: string }
+              - { label: Admin link, name: admin, widget: string }
+              - { label: Contact link, name: contact, widget: string }
+          - label: Hero section
+            name: hero
+            widget: object
+            fields:
+              - label: Video
+                name: video
+                widget: object
+                fields:
+                  - { label: Video file, name: source, widget: file }
+                  - { label: Poster image, name: poster, widget: image }
+              - { label: Band name, name: brand, widget: string }
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Heading (first line), name: titleStart, widget: string }
+              - { label: Heading emphasis, name: titleEmphasis, widget: string }
+              - { label: Description, name: copy, widget: text }
+              - { label: Button text, name: button, widget: string }
+              - { label: Button link, name: buttonHref, widget: string }
+              - { label: Scroll prompt, name: scrollLabel, widget: string }
+              - { label: Scroll accessibility label, name: scrollAriaLabel, widget: string }
+              - { label: Unmute video label, name: soundOnLabel, widget: string }
+              - { label: Mute video label, name: soundOffLabel, widget: string }
+          - label: About the band
+            name: intro
+            widget: object
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Heading (first part), name: headingStart, widget: string }
+              - { label: Heading emphasis, name: headingEmphasis, widget: string }
+              - { label: Band photo, name: image, widget: image }
+              - { label: Photo description, name: imageAlt, widget: string }
+              - { label: Lead sentence, name: lead, widget: text }
+              - { label: Description, name: copy, widget: text }
+          - label: Services
+            name: services
+            widget: object
+            fields:
+              - label: Banner
+                name: banner
+                widget: object
+                fields:
+                  - { label: Banner image, name: image, widget: image }
+                  - { label: Banner description, name: alt, widget: string }
+              - { label: Heading (first part), name: headingStart, widget: string }
+              - { label: Heading emphasis, name: headingEmphasis, widget: string }
+              - label: Service cards
+                name: items
+                widget: list
+                label_singular: Service
+                fields:
+                  - { label: Title, name: title, widget: string }
+                  - { label: Description, name: description, widget: text }
+                  - { label: Icon, name: icon, widget: image }
+          - label: Video and showcase
+            name: video
+            widget: object
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Heading (first part), name: headingStart, widget: string }
+              - { label: Heading emphasis, name: headingEmphasis, widget: string }
+              - { label: Description, name: description, widget: text }
+              - { label: YouTube link text, name: channelLabel, widget: string }
+              - { label: YouTube channel URL, name: channelUrl, widget: string }
+              - { label: YouTube video embed URL, name: playerUrl, widget: string }
+              - { label: Video accessibility title, name: playerTitle, widget: string }
+              - { label: Gallery button text, name: galleryButton, widget: string }
+              - { label: Gallery button accessibility label, name: galleryButtonLabel, widget: string }
+              - { label: Showcase image, name: galleryImage, widget: image }
+              - { label: Showcase image description, name: galleryImageAlt, widget: string, required: false }
+          - label: Photo gallery
+            name: gallery
+            widget: object
+            fields:
+              - { label: Gallery title, name: title, widget: string }
+              - { label: Close button label, name: closeLabel, widget: string }
+              - { label: Previous photo label, name: previousLabel, widget: string }
+              - { label: Next photo label, name: nextLabel, widget: string }
+              - { label: Gallery accessibility label, name: regionLabel, widget: string }
+              - label: Photos
+                name: images
+                widget: list
+                label_singular: Photo
+                fields:
+                  - { label: Photo, name: source, widget: image }
+                  - { label: Photo description, name: alt, widget: string }
+          - label: Music
+            name: music
+            widget: object
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Heading (first part), name: headingStart, widget: string }
+              - { label: Heading emphasis, name: headingEmphasis, widget: string }
+              - { label: Artists heading, name: artistsHeading, widget: string }
+              - { label: Artists accessibility label, name: artistsAriaLabel, widget: string }
+              - label: Artists covered
+                name: artists
+                widget: list
+                field: { label: Artist, name: artist, widget: string }
+              - { label: Set note, name: note, widget: text }
+          - label: Gigs
+            name: gigs
+            widget: object
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Heading (first part), name: headingStart, widget: string }
+              - { label: Heading emphasis, name: headingEmphasis, widget: string }
+              - { label: SociableKIT widget ID, name: widgetId, widget: string }
+              - { label: Facebook events URL, name: facebookUrl, widget: string }
+              - { label: Facebook button text, name: facebookButton, widget: string }
+              - { label: Note, name: note, widget: text }
+          - label: Band members
+            name: members
+            widget: object
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Heading (first part), name: headingStart, widget: string }
+              - { label: Heading emphasis, name: headingEmphasis, widget: string }
+              - label: Members
+                name: items
+                widget: list
+                label_singular: Member
+                fields:
+                  - { label: Photo, name: image, widget: image }
+                  - { label: Photo description, name: imageAlt, widget: string }
+                  - { label: Role, name: role, widget: string }
+                  - { label: Name, name: name, widget: string }
+                  - { label: Description, name: description, widget: text }
+          - label: Frequently asked questions
+            name: faq
+            widget: object
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Heading (first part), name: headingStart, widget: string }
+              - { label: Heading emphasis, name: headingEmphasis, widget: string }
+              - label: Questions
+                name: items
+                widget: list
+                label_singular: Question
+                fields:
+                  - { label: Question, name: question, widget: string }
+                  - { label: Answer, name: answer, widget: text }
+          - label: Testimonials
+            name: testimonials
+            widget: object
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Heading (first part), name: headingStart, widget: string }
+              - { label: Heading emphasis, name: headingEmphasis, widget: string }
+              - label: Quotes
+                name: items
+                widget: list
+                label_singular: Testimonial
+                fields:
+                  - { label: Quote, name: quote, widget: text }
+                  - { label: Customer name, name: author, widget: string }
+          - label: Contact and enquiry form
+            name: contact
+            widget: object
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Heading (first part), name: headingStart, widget: string }
+              - { label: Heading emphasis, name: headingEmphasis, widget: string }
+              - { label: Description, name: description, widget: text }
+              - { label: Phone, name: phone, widget: string }
+              - { label: Email, name: email, widget: string }
+              - label: Form labels and placeholders
+                name: form
+                widget: object
+                fields:
+                  - { label: First name, name: firstName, widget: string }
+                  - { label: Last name, name: lastName, widget: string }
+                  - { label: Email address, name: email, widget: string }
+                  - { label: Event date, name: eventDate, widget: string }
+                  - { label: Event location, name: location, widget: string }
+                  - { label: Location placeholder, name: locationPlaceholder, widget: string }
+                  - { label: Message label, name: message, widget: string }
+                  - { label: Message placeholder, name: messagePlaceholder, widget: text }
+                  - { label: Submit button, name: submit, widget: string }
+          - label: Footer and social links
+            name: footer
+            widget: object
+            fields:
+              - { label: Tagline, name: tagline, widget: string }
+              - { label: Copyright text, name: copyright, widget: string }
+              - label: Social links
+                name: social
+                widget: list
+                label_singular: Social link
+                fields:
+                  - { label: Platform name, name: label, widget: string }
+                  - { label: URL, name: url, widget: string }
+          - label: Background images
+            name: images
+            widget: object
+            fields:
+              - { label: Testimonial background, name: testimonialBackground, widget: image }
