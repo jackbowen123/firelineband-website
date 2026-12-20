@@ -5,8 +5,8 @@ backend:
 
 site_url: https://firelineband.co.uk
 display_url: https://firelineband.co.uk
-media_folder: assets/uploads
-public_folder: /assets/uploads
+media_folder: assets
+public_folder: /assets
 
 collections:
   - name: website

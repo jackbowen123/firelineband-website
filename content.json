@@ -2,10 +2,10 @@
   "site": {
     "title": "FireLine | Live Function Band",
     "description": "FireLine are a high-energy function band delivering top-notch live performances with a rock-edged twist.",
-    "favicon": "assets/fireline-promo.jpg"
+    "favicon": "/assets/fireline-promo.jpg"
   },
   "brand": {
-    "logo": "assets/fireline-promo.jpg",
+    "logo": "/assets/fireline-promo.jpg",
     "imageAlt": "FireLine",
     "homeLabel": "FireLine home"
   },
@@ -33,8 +33,8 @@
     "titleEmphasis": "ignite.",
     "copy": "Top-notch live performances with a rock-edged twist. Fireline brings the energy, the sound and the singalong moments to your next big night! ",
     "video": {
-      "source": "assets/first gig reel.mp4",
-      "poster": "assets/fireline-band.jpg"
+      "source": "/assets/first gig reel.mp4",
+      "poster": "/assets/fireline-band.jpg"
     },
     "buttonHref": "#contact",
     "scrollAriaLabel": "Scroll to about"
@@ -43,14 +43,14 @@
     "eyebrow": "Who we are",
     "headingStart": "Top-notch live performance with a",
     "headingEmphasis": "rock-edged twist.",
-    "image": "assets/fireline-band.jpg",
+    "image": "/assets/fireline-band.jpg",
     "imageAlt": "FireLine together at the Vintage Vault",
     "lead": "A high-energy function band with a sound all our own.",
     "copy": "FireLine brings top-notch live performance and a rock-edged twist to parties and events. From the first note to the last singalong, we’re here to make your night one to remember."
   },
   "services": {
     "banner": {
-      "image": "assets/fireline-neon-banner.svg",
+      "image": "/assets/fireline-neon-banner.svg",
       "alt": "Neon-lit silhouettes of the band"
     },
     "headingStart": "Made for",
@@ -59,17 +59,17 @@
       {
         "title": "High-energy live set",
         "description": "Big live sound, rock attitude and songs that bring everyone into the moment.",
-        "icon": "assets/neon-icon-vocal.svg"
+        "icon": "/assets/neon-icon-vocal.svg"
       },
       {
         "title": "Sound that hits",
         "description": "Powerful live performance and an onstage setup ready to bring the atmosphere.",
-        "icon": "assets/neon-icon-drums.svg"
+        "icon": "/assets/neon-icon-drums.svg"
       },
       {
         "title": "Parties & events",
         "description": "FireLine brings the soundtrack and energy for your next celebration or event.",
-        "icon": "assets/neon-icon-guitar.svg"
+        "icon": "/assets/neon-icon-guitar.svg"
       }
     ]
   },
@@ -77,7 +77,7 @@
     "headingStart": "Turn it up.",
     "galleryImageAlt": "",
     "galleryButton": "See more photos ↗",
-    "galleryImage": "assets/WhatsApp Image 2026-12-19 at 10.57.07.jpeg",
+    "galleryImage": "/assets/WhatsApp Image 2026-12-19 at 10.57.07.jpeg",
     "eyebrow": "See FireLine live",
     "channelUrl": "https://www.youtube.com/@firelineband-c2w",
     "playerUrl": "https://www.youtube.com/embed/wo9KggwCZvA?rel=0",
@@ -95,19 +95,19 @@
     "regionLabel": "FireLine gallery photos",
     "images": [
       {
-        "source": "assets/gallery/WhatsApp Image 2026-12-19 at 10.57.07_.jpeg",
+        "source": "/assets/gallery/WhatsApp Image 2026-12-19 at 10.57.07_.jpeg",
         "alt": "FireLine performing together on stage under red lights."
       },
       {
-        "source": "assets/gallery/WhatsApp Image 2026-12-19 at 14.24.21.jpeg",
+        "source": "/assets/gallery/WhatsApp Image 2026-12-19 at 14.24.21.jpeg",
         "alt": "FireLine guitarist performing with his guitar under blue stage lights."
       },
       {
-        "source": "assets/gallery/WhatsApp Image 2026-11-11 at 11.08.45.jpeg",
+        "source": "/assets/gallery/WhatsApp Image 2026-11-11 at 11.08.45.jpeg",
         "alt": "FireLine neon promotional poster for a show at The Red Lion in Sundon."
       },
       {
-        "source": "assets/gallery/fireline-band.jpg",
+        "source": "/assets/gallery/fireline-band.jpg",
         "alt": "FireLine together at the Vintage Vault."
       }
     ]
@@ -157,28 +157,28 @@
     "headingEmphasis": "One live sound.",
     "items": [
       {
-        "image": "assets/1WhatsApp Image 2026-12-20 at 16.29.22.jpeg",
+        "image": "/assets/1WhatsApp Image 2026-12-20 at 16.29.22.jpeg",
         "imageAlt": "FireLine vocalist singing into a microphone",
         "role": "Lead vocals",
         "name": "Ginny",
         "description": "Bringing the songs to life and drawing the room into the moment."
       },
       {
-        "image": "assets/_WhatsApp Image 2026-12-20 at 16.29.22.jpeg",
+        "image": "/assets/_WhatsApp Image 2026-12-20 at 16.29.22.jpeg",
         "imageAlt": "FireLine bass player performing on stage",
         "role": "Bass",
         "name": "Callum",
         "description": "Locking in with the drums to keep every song moving."
       },
       {
-        "image": "assets/WhatsApp Image 2026-12-20 at 16.28.11.jpeg",
+        "image": "/assets/WhatsApp Image 2026-12-20 at 16.28.11.jpeg",
         "imageAlt": "FireLine guitarist playing under blue stage lights",
         "role": "Guitar",
         "name": "Jack",
         "description": "Driving the set with the riffs, hooks and rock-edged sound."
       },
       {
-        "image": "assets/WhatsApp Image 2026-12-20 at 16.29.22.jpeg",
+        "image": "/assets/WhatsApp Image 2026-12-20 at 16.29.22.jpeg",
         "imageAlt": "FireLine drummer performing under purple stage lights",
         "role": "Drums",
         "name": "Andy",
@@ -270,6 +270,6 @@
     ]
   },
   "images": {
-    "testimonialBackground": "assets/fireline-promo.jpg"
+    "testimonialBackground": "/assets/fireline-promo.jpg"
   }
 }
