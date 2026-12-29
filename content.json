@@ -89,7 +89,7 @@
     "galleryButtonLabel": "Open FireLine photo gallery",
     "channelLabel": "Visit our YouTube channel",
     "playerTitle": "Fireline Live at the Vintage Vault",
-    "description": "Watch FireLine live at the Vintage Vault, from the band’s YouTube channel.",
+    "description": "Watch FireLine live, from the band’s YouTube channel.",
     "headingEmphasis": "Get a feel for the show."
   },
   "gallery": {
@@ -237,7 +237,7 @@
         "answer": "We can tailor the set to your event, including its length and breaks."
       },
       {
-        "question": "What equipment do you need?",
+        "question": "What equipment is required?",
         "answer": "We bring all the kit: PA, lights, drum kit and instruments. We just need a power source."
       },
       {
