@@ -48,6 +48,7 @@ a { color: inherit; text-decoration: none; }
 .nav a { transition: color .2s; }
 .nav a:hover { color: var(--yellow); }
 .nav-cta { border: 1px solid rgba(255,255,255,.55); padding: 14px 18px; }
+@media (min-width: 901px) and (max-width: 1199px) { .nav { gap: 15px; font-size: 11px; letter-spacing: .4px; white-space: nowrap; } .nav-cta { padding: 12px; } }
 .menu-button { display: none; }
 .menu-backdrop { display: none; }
 

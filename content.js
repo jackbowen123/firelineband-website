@@ -19,6 +19,7 @@ window.FIRELINE_CONTENT = {
     gigs: "Gigs",
     members: "Meet the band",
     faq: "Booking & FAQ",
+    admin: "Admin",
     contact: "Contact"
   },
   hero: {
