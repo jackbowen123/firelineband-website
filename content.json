@@ -77,7 +77,7 @@
     "headingStart": "Turn it up.",
     "galleryImageAlt": "",
     "galleryButton": "See more photos ↗",
-    "galleryImage": "/assets/WhatsApp Image 2026-12-19 at 10.57.07.jpeg",
+    "galleryImage": "/assets/2whatsapp-image-2026-12-22-at-19.03.15.jpeg",
     "eyebrow": "See FireLine live",
     "channelUrl": "https://www.youtube.com/@firelineband-c2w",
     "playerUrl": "https://www.youtube.com/embed/wo9KggwCZvA?rel=0",
@@ -109,6 +109,10 @@
       {
         "source": "/assets/gallery/fireline-band.jpg",
         "alt": "FireLine together at the Vintage Vault."
+      },
+      {
+        "source": "/assets/screenshot-2026-12-29-150414.jpg",
+        "alt": "the fox "
       },
       {
         "source": "/assets/2whatsapp-image-2026-12-22-at-19.03.15.jpeg",
@@ -243,16 +247,16 @@
     "headingEmphasis": "say.",
     "items": [
       {
-        "quote": "“Add your first customer quote here.”",
-        "author": "Customer name"
+        "quote": "\"Fireline are an excellent band. Brilliant variation of music, great energy and performers who can read the crowd and keep the energy through the whole set. Amazing musicians, definitely recommend!!\"",
+        "author": "Dan Q"
       },
       {
-        "quote": "“Add your second customer quote here.”",
-        "author": "Customer name"
+        "quote": "\"Fantastic band! Timing is amazing! Vibe is buzzing! And all extremely talented! Would 100% for all occasions!!! We will definitely look for their next gig!!! ❤️🥁🎤🎸\"",
+        "author": "Sammi H"
       },
       {
-        "quote": "“Add your third customer quote here.”",
-        "author": "Customer name"
+        "quote": "\"The band delivered one of the most enjoyable live shows I’ve seen. They were professional, friendly and clearly well rehearsed. The atmosphere they created had people dancing, singing and smiling all night. As an audience member, it felt like a genuinely memorable experience, and I’d recommend them to anyone looking for top-quality live music.\"",
+        "author": "Andy G"
       }
     ]
   },
@@ -261,7 +265,7 @@
     "headingStart": "Check your date",
     "headingEmphasis": "and get in touch.",
     "description": "Tell us about your event and we’ll come back to you with availability and a tailored quote.",
-    "phone": "Phone: [phone number]",
+    "phone": "Phone: +447739153597",
     "email": "Firelineband2026@gmail.com",
     "form": {
       "lastName": "Last name",
