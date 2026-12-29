@@ -277,6 +277,7 @@ window.FIRELINE_CONTENT = {
     }
   },
   footer: {
+    followHeading: "Follow FireLine",
     tagline: "Live music for every celebration.",
     copyright: "FireLine. All rights reserved.",
     social: [

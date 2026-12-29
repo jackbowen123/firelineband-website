@@ -227,6 +227,7 @@ collections:
             name: footer
             widget: object
             fields:
+              - { label: Social icons heading, name: followHeading, widget: string }
               - { label: Tagline, name: tagline, widget: string }
               - { label: Copyright text, name: copyright, widget: string }
               - label: Social links

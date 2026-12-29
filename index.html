@@ -12,6 +12,11 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="icon-facebook" viewBox="0 0 24 24"><path fill="#fff" d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.6-1.6h1.7V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.6H7.7V14h2.7v8z"/></symbol>
+    <symbol id="icon-youtube" viewBox="0 0 24 24"><rect x="1.5" y="5" width="21" height="14" rx="4" fill="#fff"/><path fill="#f00" d="m10 9 5.5 3-5.5 3z"/></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24"><g fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.3" cy="6.7" r="1.4" fill="#fff"/></symbol>
+  </svg>
   <header class="header header-at-top header-video-visible" id="top">
     <a class="brand" href="#top" aria-label="FireLine home" data-content-aria-label="brand.homeLabel">
       <img class="brand-art" src="assets/fireline-promo.jpg" alt="FireLine" data-content-src="brand.logo" data-content-alt="brand.imageAlt">
@@ -57,6 +62,11 @@
         <div class="hero-actions">
           <a class="button button-primary" href="#contact" data-content-text="hero.button" data-content-href="hero.buttonHref">Enquire now</a>
         </div>
+                  <div class="social-links">
+                    <a class="social-facebook" href="https://www.facebook.com/profile.php?id=61587026708968" target="_blank" rel="noreferrer" aria-label="FireLine on Facebook" title="Facebook" data-content-href="footer.social.0.url"><svg aria-hidden="true"><use href="#icon-facebook"/></svg></a>
+                    <a class="social-youtube" href="https://www.youtube.com/@firelineband-c2w" target="_blank" rel="noreferrer" aria-label="FireLine on YouTube" title="YouTube" data-content-href="footer.social.1.url"><svg aria-hidden="true"><use href="#icon-youtube"/></svg></a>
+                    <a class="social-instagram" href="https://www.instagram.com/firelineband/" target="_blank" rel="noreferrer" aria-label="FireLine on Instagram" title="Instagram" data-content-href="footer.social.2.url"><svg aria-hidden="true"><use href="#icon-instagram"/></svg></a>
+                  </div>
       </div>
       <a class="scroll-cue" href="#about" aria-label="Scroll to about" data-content-aria-label="hero.scrollAriaLabel">
         <span data-content-text="hero.scrollLabel">Discover</span><i></i>
@@ -286,12 +296,15 @@
   </main>
 
   <footer>
-    <p data-content-text="footer.tagline">High-energy live music for every celebration.</p>
-    <div class="social-links">
-      <a href="https://www.facebook.com/profile.php?id=61587026708968" target="_blank" rel="noreferrer" data-content-href="footer.social.0.url" data-content-text="footer.social.0.label">Facebook</a>
-      <a href="https://www.youtube.com/@firelineband-c2w" target="_blank" rel="noreferrer" data-content-href="footer.social.1.url" data-content-text="footer.social.1.label">YouTube</a>
-      <a href="https://www.instagram.com/firelineband/" target="_blank" rel="noreferrer" data-content-href="footer.social.2.url" data-content-text="footer.social.2.label">Instagram</a>
+    <div class="footer-follow">
+      <h2 data-content-text="footer.followHeading">Follow FireLine</h2>
+      <div class="social-links">
+        <a class="social-facebook" href="https://www.facebook.com/profile.php?id=61587026708968" target="_blank" rel="noreferrer" aria-label="FireLine on Facebook" title="Facebook" data-content-href="footer.social.0.url"><svg aria-hidden="true"><use href="#icon-facebook"/></svg></a>
+        <a class="social-youtube" href="https://www.youtube.com/@firelineband-c2w" target="_blank" rel="noreferrer" aria-label="FireLine on YouTube" title="YouTube" data-content-href="footer.social.1.url"><svg aria-hidden="true"><use href="#icon-youtube"/></svg></a>
+        <a class="social-instagram" href="https://www.instagram.com/firelineband/" target="_blank" rel="noreferrer" aria-label="FireLine on Instagram" title="Instagram" data-content-href="footer.social.2.url"><svg aria-hidden="true"><use href="#icon-instagram"/></svg></a>
+      </div>
     </div>
+    <p data-content-text="footer.tagline">High-energy live music for every celebration.</p>
     <small>© <span id="year"></span> <span data-content-text="footer.copyright">FireLine. All rights reserved.</span></small>
   </footer>
 
