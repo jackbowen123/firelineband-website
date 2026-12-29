@@ -50,7 +50,7 @@ window.FIRELINE_CONTENT = {
   },
   services: {
     banner: {
-      image: "assets/fireline-neon-banner.svg",
+      image: "assets/fireline-neon-banner.jpg",
       alt: "Neon-lit silhouettes of the band"
     },
     headingStart: "Made for",
@@ -59,17 +59,22 @@ window.FIRELINE_CONTENT = {
       {
         title: "High-energy live set",
         description: "Big live sound, rock attitude and songs that bring everyone into the moment.",
-        icon: "assets/neon-icon-vocal.svg"
+        icon: "assets/icon-singer.jpg"
       },
       {
         title: "Sound that hits",
         description: "Powerful live performance and an onstage setup ready to bring the atmosphere.",
-        icon: "assets/neon-icon-drums.svg"
+        icon: "assets/icon-drummer.jpg"
       },
       {
         title: "Parties & events",
         description: "FireLine brings the soundtrack and energy for your next celebration or event.",
-        icon: "assets/neon-icon-guitar.svg"
+        icon: "assets/icon-guitarist.jpg"
+      },
+      {
+        title: "Songs you know",
+        description: "Classic anthems to today's favourites, made for singing along.",
+        icon: "assets/icon-bassist.jpg"
       }
     ]
   },
@@ -205,7 +210,7 @@ window.FIRELINE_CONTENT = {
       },
       {
         question: "How do I enquire about a date?",
-        answer: "Use the contact form below or email jbowen504@gmail.com with your date and event details."
+        answer: "Use the contact form below or email Firelineband2026@gmail.com with your date and event details."
       },
       {
         question: "Where can I find your upcoming gigs?",
@@ -238,7 +243,7 @@ window.FIRELINE_CONTENT = {
     headingEmphasis: "and get in touch.",
     description: "Tell us about your event and we’ll come back to you with availability and a tailored quote.",
     phone: "Phone: [phone number]",
-    email: "jbowen504@gmail.com",
+    email: "Firelineband2026@gmail.com",
     form: {
       firstName: "First name",
       lastName: "Last name",
