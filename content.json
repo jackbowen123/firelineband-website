@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "FireLine | Live Function Band in Northamptonshire & Bedfordshire",
-    "description": "FireLine are a live function band playing rock and pop singalongs for     weddings, parties, pubs and clubs in Northamptonshire, Bedfordshire and beyond.",
+    "description": "FireLine are a live function band playing rock and pop singalongs for weddings, parties, pubs and clubs  and beyond.",
     "favicon": "/assets/fireline-promo.jpg"
   },
   "brand": {
@@ -16,9 +16,9 @@
     "menuOpen": "Open menu",
     "about": "About",
     "gigs": "Gigs",
+    "admin": "Admin",
     "label": "Main navigation",
     "faq": "Booking & FAQ",
-    "admin": "Admin",
     "members": "Meet the band",
     "menuClose": "Close menu"
   },
