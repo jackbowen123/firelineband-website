@@ -1,7 +1,7 @@
 window.FIRELINE_CONTENT = {
   site: {
-    title: "FireLine | Live Function Band",
-    description: "FireLine are a high-energy function band delivering top-notch live performances with a rock-edged twist.",
+    title: "FireLine | Live Function Band in Northamptonshire & Bedfordshire",
+    description: "FireLine are a live function band playing rock and pop singalongs for     weddings, parties, pubs and clubs in Northamptonshire, Bedfordshire and beyond.",
     favicon: "assets/fireline-promo.jpg"
   },
   brand: {
@@ -18,8 +18,7 @@ window.FIRELINE_CONTENT = {
     music: "Music",
     gigs: "Gigs",
     members: "Meet the band",
-    faq: "FAQ",
-    admin: "Admin",
+    faq: "Booking & FAQ",
     contact: "Contact"
   },
   hero: {
@@ -31,7 +30,7 @@ window.FIRELINE_CONTENT = {
     eyebrow: "High-energy live function band",
     titleStart: "Make your night",
     titleEmphasis: "ignite.",
-    copy: "Top-notch live performances with a rock-edged twist. FireLine brings the energy, the sound and the singalong moments to your next big night.",
+    copy: "Rock and pop singalongs for weddings, parties, pubs and clubs across Northamptonshire, Bedfordshire and beyond. FireLine brings the sound, the energy and a room full of voices to your next big night.",
     button: "Enquire now",
     buttonHref: "#contact",
     scrollLabel: "Discover",
@@ -41,12 +40,12 @@ window.FIRELINE_CONTENT = {
   },
   intro: {
     eyebrow: "Who we are",
-    headingStart: "Top-notch live performance with a",
-    headingEmphasis: "rock-edged twist.",
+    headingStart: "",
+    headingEmphasis: "",
     image: "assets/fireline-band.jpg",
     imageAlt: "FireLine together at the Vintage Vault",
-    lead: "A high-energy function band with a sound all our own.",
-    copy: "FireLine brings top-notch live performance and a rock-edged twist to parties and events. From the first note to the last singalong, we’re here to make your night one to remember."
+    lead: "A live covers band built for singalongs.",
+    copy: "From Queen and Bon Jovi to Taylor Swift and The Killers, FireLine plays the songs people know every word to. From the first note to the last chorus, we’re here to make your night one to remember."
   },
   services: {
     banner: {
@@ -193,12 +192,32 @@ window.FIRELINE_CONTENT = {
   },
   faq: {
     eyebrow: "The useful details",
-    headingStart: "Frequently asked",
-    headingEmphasis: "questions.",
+    headingStart: "Booking",
+    headingEmphasis: "and FAQs.",
     items: [
       {
         question: "What kind of events do FireLine play?",
-        answer: "FireLine are a high-energy covers band for parties, pubs, clubs, weddings and other events."
+        answer: "Weddings, birthdays, pubs, clubs, corporate events, parties and more."
+      },
+      {
+        question: "Where are you based and how far do you travel?",
+        answer: "We’re based around Northamptonshire and Bedfordshire. There’s no travel limit, as travel is built into your quote."
+      },
+      {
+        question: "How long do you play for?",
+        answer: "We can tailor the set to your event, including its length and breaks."
+      },
+      {
+        question: "What equipment do you need?",
+        answer: "We bring all the kit: PA, lights, drum kit and instruments. We just need a power source."
+      },
+      {
+        question: "Are you insured?",
+        answer: "Yes, we have £1 million public liability insurance."
+      },
+      {
+        question: "How much does it cost?",
+        answer: "Contact us for a price. Tell us your date, location and type of event and we’ll send a tailored quote."
       },
       {
         question: "What music do you play?",
@@ -242,7 +261,8 @@ window.FIRELINE_CONTENT = {
     headingStart: "Check your date",
     headingEmphasis: "and get in touch.",
     description: "Tell us about your event and we’ll come back to you with availability and a tailored quote.",
-    phone: "Phone: [phone number]",
+    phone: "Phone: 07739 153597",
+    stickyButton: "Enquire now",
     email: "Firelineband2026@gmail.com",
     form: {
       firstName: "First name",
@@ -257,7 +277,7 @@ window.FIRELINE_CONTENT = {
     }
   },
   footer: {
-    tagline: "High-energy live music for every celebration.",
+    tagline: "Live music for every celebration.",
     copyright: "FireLine. All rights reserved.",
     social: [
       {

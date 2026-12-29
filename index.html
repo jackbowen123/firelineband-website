@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="header" id="top">
+  <header class="header header-at-top header-video-visible" id="top">
     <a class="brand" href="#top" aria-label="FireLine home" data-content-aria-label="brand.homeLabel">
       <img class="brand-art" src="assets/fireline-promo.jpg" alt="FireLine" data-content-src="brand.logo" data-content-alt="brand.imageAlt">
     </a>
@@ -27,7 +27,6 @@
       <a href="#gigs" data-content-text="navigation.gigs">Gigs</a>
       <a href="#members" data-content-text="navigation.members">Meet the band</a>
       <a href="#faq" data-content-text="navigation.faq">FAQ</a>
-      <a href="/admin/index.html" data-content-text="navigation.admin">Admin</a>
       <a class="nav-cta" href="#contact" data-content-text="navigation.contact">Contact</a>
     </nav>
   </header>
@@ -67,7 +66,7 @@
     <section class="intro" id="about">
       <div class="section-heading reveal">
         <p class="eyebrow" data-content-text="intro.eyebrow">Who we are</p>
-        <h2><span data-content-text="intro.headingStart">Top-notch live performance with a</span> <em data-content-text="intro.headingEmphasis">rock-edged twist.</em></h2>
+        <h2 data-hide-when-empty hidden><span data-content-text="intro.headingStart" data-content-optional></span> <em data-content-text="intro.headingEmphasis" data-content-optional></em></h2>
       </div>
       <div class="intro-grid">
         <div class="intro-image reveal">
@@ -158,6 +157,27 @@
       </div>
     </dialog>
 
+    <section class="quote-strip">
+      <div class="section-heading centered reveal">
+        <p class="eyebrow" data-content-text="testimonials.eyebrow">Kind words</p>
+        <h2><span data-content-text="testimonials.headingStart">What people</span> <em data-content-text="testimonials.headingEmphasis">say.</em></h2>
+      </div>
+      <div class="testimonial-grid">
+        <article class="testimonial reveal">
+          <blockquote data-content-text="testimonials.items.0.quote">“Add your first customer quote here.”</blockquote>
+          <p class="testimonial-author" data-content-text="testimonials.items.0.author">Customer name</p>
+        </article>
+        <article class="testimonial reveal">
+          <blockquote data-content-text="testimonials.items.1.quote">“Add your second customer quote here.”</blockquote>
+          <p class="testimonial-author" data-content-text="testimonials.items.1.author">Customer name</p>
+        </article>
+        <article class="testimonial reveal">
+          <blockquote data-content-text="testimonials.items.2.quote">“Add your third customer quote here.”</blockquote>
+          <p class="testimonial-author" data-content-text="testimonials.items.2.author">Customer name</p>
+        </article>
+      </div>
+    </section>
+
     <section class="music" id="music">
       <div class="music-panel reveal">
         <p class="eyebrow" data-content-text="music.eyebrow">Our sound</p>
@@ -232,47 +252,6 @@
         <h2><span data-content-text="faq.headingStart">Frequently asked</span> <em data-content-text="faq.headingEmphasis">questions.</em></h2>
       </div>
       <div class="faq-list reveal">
-        <details>
-          <summary data-content-text="faq.items.0.question">What kind of events do FireLine play?</summary>
-          <p data-content-text="faq.items.0.answer">FireLine are a high-energy covers band for parties, pubs, clubs, weddings and other events.</p>
-        </details>
-        <details>
-          <summary data-content-text="faq.items.1.question">What music do you play?</summary>
-          <p data-content-text="faq.items.1.answer">The set spans decades and styles, with covers from classic artists like Queen and Stevie Wonder to current pop favourites. See the music section for more examples.</p>
-        </details>
-        <details>
-          <summary data-content-text="faq.items.2.question">Can we request songs?</summary>
-          <p data-content-text="faq.items.2.answer">Tell us about any must-play songs when you enquire, and we’ll confirm what we can include.</p>
-        </details>
-        <details>
-          <summary data-content-text="faq.items.3.question">How do I enquire about a date?</summary>
-          <p data-content-text="faq.items.3.answer">Use the contact form below or email Firelineband2026@gmail.com with your date and event details.</p>
-        </details>
-        <details>
-          <summary data-content-text="faq.items.4.question">Where can I find your upcoming gigs?</summary>
-          <p data-content-text="faq.items.4.answer">Visit FireLine’s Facebook Events page for the latest public dates and event details.</p>
-        </details>
-      </div>
-    </section>
-
-    <section class="quote-strip">
-      <div class="section-heading centered reveal">
-        <p class="eyebrow" data-content-text="testimonials.eyebrow">Kind words</p>
-        <h2><span data-content-text="testimonials.headingStart">What people</span> <em data-content-text="testimonials.headingEmphasis">say.</em></h2>
-      </div>
-      <div class="testimonial-grid">
-        <article class="testimonial reveal">
-          <blockquote data-content-text="testimonials.items.0.quote">“Add your first customer quote here.”</blockquote>
-          <p class="testimonial-author" data-content-text="testimonials.items.0.author">Customer name</p>
-        </article>
-        <article class="testimonial reveal">
-          <blockquote data-content-text="testimonials.items.1.quote">“Add your second customer quote here.”</blockquote>
-          <p class="testimonial-author" data-content-text="testimonials.items.1.author">Customer name</p>
-        </article>
-        <article class="testimonial reveal">
-          <blockquote data-content-text="testimonials.items.2.quote">“Add your third customer quote here.”</blockquote>
-          <p class="testimonial-author" data-content-text="testimonials.items.2.author">Customer name</p>
-        </article>
       </div>
     </section>
 
@@ -282,22 +261,26 @@
         <h2><span data-content-text="contact.headingStart">Check your date</span><br><em data-content-text="contact.headingEmphasis">and get in touch.</em></h2>
         <p data-content-text="contact.description">Tell us about your event and we’ll come back to you with availability and a tailored quote.</p>
         <div class="contact-details">
-          <span data-content-text="contact.phone">Phone: [phone number]</span>
+          <a href="tel:+447739153597" data-content-text="contact.phone" data-content-phone-link>Phone: 07739 153597</a>
           <a href="mailto:Firelineband2026@gmail.com" data-content-email-link>Firelineband2026@gmail.com</a>
         </div>
       </div>
-      <form class="contact-form reveal" action="mailto:Firelineband2026@gmail.com" method="post" enctype="text/plain">
+      <form class="contact-form reveal" name="enquiry" action="/" method="post" data-netlify="true" netlify-honeypot="company">
+        <input type="hidden" name="form-name" value="enquiry">
+        <input type="hidden" name="subject" value="New FireLine website enquiry">
+        <p class="form-honeypot" hidden><label>Leave this empty<input type="text" name="company" tabindex="-1" autocomplete="off"></label></p>
         <div class="field-row">
           <label><span data-content-text="contact.form.firstName">First name</span><input type="text" name="First name" required></label>
           <label><span data-content-text="contact.form.lastName">Last name</span><input type="text" name="Last name" required></label>
         </div>
-        <label><span data-content-text="contact.form.email">Email address</span><input type="email" name="Email" required></label>
+        <label><span data-content-text="contact.form.email">Email address</span><input type="email" name="email" required></label>
         <div class="field-row">
           <label><span data-content-text="contact.form.eventDate">Event date</span><input type="date" name="Event date" required></label>
           <label><span data-content-text="contact.form.location">Event location</span><input type="text" name="Location" placeholder="Town or postcode" required data-content-placeholder="contact.form.locationPlaceholder"></label>
         </div>
         <label><span data-content-text="contact.form.message">Tell us about your event</span><textarea name="Message" rows="4" placeholder="Event type, venue, guest count and anything else…" data-content-placeholder="contact.form.messagePlaceholder"></textarea></label>
         <button class="button button-primary" type="submit" data-content-text="contact.form.submit">Send enquiry</button>
+                <p class="form-status" role="status"></p>
       </form>
     </section>
   </main>
@@ -311,6 +294,8 @@
     </div>
     <small>© <span id="year"></span> <span data-content-text="footer.copyright">FireLine. All rights reserved.</span></small>
   </footer>
+
+  <a class="button button-primary sticky-enquire" href="#contact" data-content-text="contact.stickyButton">Enquire now</a>
 
   <script src="content-loader.js?v=1"></script>
 </body>

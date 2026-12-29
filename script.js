@@ -10,7 +10,15 @@ const readContent = (path) => {
 };
 
 document.querySelectorAll("[data-content-text]").forEach((element) => {
-  element.textContent = readContent(element.dataset.contentText);
+  const path = element.dataset.contentText;
+  // The admin page may omit optional fields that are left blank.
+  const isBlank = element.hasAttribute("data-content-optional")
+    && !path.split(".").reduce((current, key) => current && current[key], siteContent);
+  element.textContent = isBlank ? "" : readContent(path);
+});
+
+document.querySelectorAll("[data-hide-when-empty]").forEach((element) => {
+  element.hidden = !element.textContent.trim();
 });
 
 [
@@ -36,7 +44,32 @@ document.querySelector("[data-content-meta]").setAttribute("content", readConten
 const contactEmail = readContent("contact.email");
 document.querySelector("[data-content-email-link]").setAttribute("href", `mailto:${contactEmail}`);
 document.querySelector("[data-content-email-link]").textContent = contactEmail;
-document.querySelector(".contact-form").setAttribute("action", `mailto:${contactEmail}`);
+
+const phoneNumber = readContent("contact.phone").replace(/[^\d+]/g, "").replace(/^0/, "+44");
+document.querySelector("[data-content-phone-link]").setAttribute("href", `tel:${phoneNumber}`);
+
+const contactForm = document.querySelector(".contact-form");
+const formStatus = contactForm.querySelector(".form-status");
+const submitButton = contactForm.querySelector("[type=submit]");
+contactForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  submitButton.disabled = true;
+  formStatus.textContent = "Sending…";
+  try {
+    const response = await fetch("/", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams(new FormData(contactForm)).toString()
+    });
+    if (!response.ok) throw new Error(`Enquiry failed (${response.status}).`);
+    contactForm.reset();
+    formStatus.textContent = "Thanks, your enquiry has been sent. We’ll be in touch soon.";
+  } catch (error) {
+    console.error(error);
+    formStatus.textContent = `Sorry, that didn’t send. Please email ${contactEmail} instead.`;
+  }
+  submitButton.disabled = false;
+});
 
 const backgroundImage = readContent("images.testimonialBackground").replace(/["\\\n\r]/g, "\\$&");
 document.documentElement.style.setProperty("--testimonial-background-image", `url("${backgroundImage}")`);
@@ -149,6 +182,7 @@ document.addEventListener("keydown", (event) => {
 let lastScrollY = window.scrollY;
 const updateHeaderOnScroll = () => {
   const currentScrollY = window.scrollY;
+  header.classList.toggle("header-at-top", currentScrollY <= 8);
   if (!window.matchMedia("(max-width: 900px)").matches) {
     finishHeaderNavigation();
     if (nav.classList.contains("open")) setMenuOpen(false);
@@ -168,6 +202,18 @@ const updateHeaderOnScroll = () => {
 
 window.addEventListener("scroll", updateHeaderOnScroll, { passive: true });
 window.addEventListener("resize", updateHeaderOnScroll);
+updateHeaderOnScroll();
+
+const stickyEnquire = document.querySelector(".sticky-enquire");
+const sectionsWithoutSticky = new Set();
+const stickyObserver = new IntersectionObserver((entries) => {
+  entries.forEach(({ target, isIntersecting }) => {
+    if (isIntersecting) sectionsWithoutSticky.add(target);
+    else sectionsWithoutSticky.delete(target);
+  });
+  stickyEnquire.classList.toggle("visible", sectionsWithoutSticky.size === 0);
+});
+document.querySelectorAll(".hero, .contact, footer").forEach((element) => stickyObserver.observe(element));
 
 const observer = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
@@ -252,6 +298,17 @@ photoGallery.addEventListener("click", (event) => {
 photoGallery.addEventListener("close", () => galleryTrigger.focus());
 
 document.querySelector("#year").textContent = new Date().getFullYear();
+
+const faqList = document.querySelector(".faq-list");
+siteContent.faq.items.forEach(({ question, answer }) => {
+  const details = document.createElement("details");
+  const summary = document.createElement("summary");
+  const text = document.createElement("p");
+  summary.textContent = question;
+  text.textContent = answer;
+  details.append(summary, text);
+  faqList.append(details);
+});
 
 const songs = document.querySelector(".songs");
 siteContent.music.artists.forEach((artist) => {
